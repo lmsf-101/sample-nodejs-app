@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axion Consulting — Engineering Tomorrow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">AX<span>ION</span></div>
+    <ul class="nav__links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#stats">About</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__cta" onclick="scrollToSection('contact')">Get Started</button>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#stats" onclick="closeMenu()">About</a>
+    <a href="#team" onclick="closeMenu()">Team</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__grid-lines" aria-hidden="true"></div>
+    <div class="hero__content">
+      <div class="hero__badge">Cloud · DevOps · Cybersecurity</div>
+      <h1 class="hero__title">
+        Engineering<br />
+        <span class="hero__title--accent">Tomorrow's</span><br />
+        Infrastructure
+      </h1>
+      <p class="hero__subtitle">
+        We architect, secure, and scale cloud systems for companies that can't afford to stand still.
+      </p>
+      <div class="hero__actions">
+        <button class="btn btn--primary" onclick="scrollToSection('services')">Explore Services</button>
+        <button class="btn btn--ghost" onclick="scrollToSection('contact')">Talk to an Expert</button>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__img-wrapper">
+        <img src="https://placehold.co/560x420/0d0f14/00d4ff?text=AXION+CONSULTING&font=syne" alt="Axion Consulting" />
+        <div class="hero__img-badge">AWS Partner</div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">scroll ↓</div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Core Services</h2>
+      </div>
+      <div class="services__grid">
+
+        <div class="service-card" data-index="0">
+          <div class="service-card__icon">☁️</div>
+          <img src="https://placehold.co/380x200/111318/00d4ff?text=Cloud+Architecture&font=syne" alt="Cloud Architecture" />
+          <h3>Cloud Architecture</h3>
+          <p>Design and migration of scalable multi-cloud and hybrid infrastructures tailored to your business needs.</p>
+          <a href="#contact" class="service-card__link">Learn more →</a>
+        </div>
+
+        <div class="service-card" data-index="1">
+          <div class="service-card__icon">⚙️</div>
+          <img src="https://placehold.co/380x200/111318/00d4ff?text=DevOps+%26+CI%2FCD&font=syne" alt="DevOps" />
+          <h3>DevOps & CI/CD</h3>
+          <p>Automated pipelines, containerization with Docker & Kubernetes, and Infrastructure as Code with Terraform.</p>
+          <a href="#contact" class="service-card__link">Learn more →</a>
+        </div>
+
+        <div class="service-card" data-index="2">
+          <div class="service-card__icon">🔐</div>
+          <img src="https://placehold.co/380x200/111318/00d4ff?text=Cybersecurity&font=syne" alt="Cybersecurity" />
+          <h3>Cybersecurity</h3>
+          <p>Threat modeling, penetration testing, SOC implementation, and compliance frameworks for regulated industries.</p>
+          <a href="#contact" class="service-card__link">Learn more →</a>
+        </div>
+
+        <div class="service-card" data-index="3">
+          <div class="service-card__icon">📊</div>
+          <img src="https://placehold.co/380x200/111318/00d4ff?text=Data+%26+Analytics&font=syne" alt="Data & Analytics" />
+          <h3>Data & Analytics</h3>
+          <p>Data lake architecture, real-time streaming pipelines, and BI dashboards that drive strategic decisions.</p>
+          <a href="#contact" class="service-card__link">Learn more →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" id="stats">
+    <div class="container">
+      <div class="stats__inner">
+        <div class="stat" data-target="150">
+          <span class="stat__number" data-target="150">0</span>
+          <span class="stat__suffix">+</span>
+          <p class="stat__label">Projects Delivered</p>
+        </div>
+        <div class="stat" data-target="40">
+          <span class="stat__number" data-target="40">0</span>
+          <span class="stat__suffix">+</span>
+          <p class="stat__label">Enterprise Clients</p>
+        </div>
+        <div class="stat" data-target="99">
+          <span class="stat__number" data-target="99">0</span>
+          <span class="stat__suffix">%</span>
+          <p class="stat__label">Uptime SLA</p>
+        </div>
+        <div class="stat" data-target="8">
+          <span class="stat__number" data-target="8">0</span>
+          <span class="stat__suffix">+</span>
+          <p class="stat__label">Years of Experience</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">The People</span>
+        <h2 class="section-title">Meet the Team</h2>
+      </div>
+      <div class="team__grid">
+
+        <div class="team-card">
+          <img src="https://placehold.co/260x260/1a1d26/00d4ff?text=CM&font=syne" alt="Carlos Montoya" />
+          <div class="team-card__info">
+            <h4>Carlos Montoya</h4>
+            <span>Cloud Architect · AWS Solutions Architect Pro</span>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <img src="https://placehold.co/260x260/1a1d26/e8ff00?text=SR&font=syne" alt="Sofía Reyes" />
+          <div class="team-card__info">
+            <h4>Sofía Reyes</h4>
+            <span>Lead DevOps Engineer · CKA Certified</span>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <img src="https://placehold.co/260x260/1a1d26/ff6b6b?text=DV&font=syne" alt="Diego Vargas" />
+          <div class="team-card__info">
+            <h4>Diego Vargas</h4>
+            <span>Cybersecurity Lead · OSCP · CISSP</span>
+          </div>
+        </div>
+
+        <div class="team-card">
+          <img src="https://placehold.co/260x260/1a1d26/00d4ff?text=AL&font=syne" alt="Ana Lucía Torres" />
+          <div class="team-card__info">
+            <h4>Ana Lucía Torres</h4>
+            <span>Data Engineer · Databricks Certified</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__inner">
+        <div class="contact__left">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="section-title">Let's Build<br />Something Great</h2>
+          <p>Tell us about your challenge. We'll respond within 24 hours with a tailored approach.</p>
+          <div class="contact__info">
+            <p>📧 hello@axion-consulting.io</p>
+            <p>📞 +1 (555) 000-1234</p>
+            <p>📍 San Francisco, CA · Remote Worldwide</p>
+          </div>
+        </div>
+        <div class="contact__right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="John Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Work Email</label>
+              <input type="email" id="email" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="service">Service of Interest</label>
+              <select id="service">
+                <option value="">Select a service...</option>
+                <option>Cloud Architecture</option>
+                <option>DevOps & CI/CD</option>
+                <option>Cybersecurity</option>
+                <option>Data & Analytics</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__logo">AX<span>ION</span></div>
+        <p class="footer__copy">© 2025 Axion Consulting. All rights reserved.</p>
+        <div class="footer__links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>
